@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StrideLab | Ayakkabı Vitrini</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-logo">SL</span>
+        <div>
+          <h1>StrideLab</h1>
+          <p class="brand-sub">E-Ticaret Ayakkabı Vitrini</p>
+        </div>
+      </div>
+
+      <div class="search-wrap">
+        <input
+          type="search"
+          id="arama-kutusu"
+          placeholder="Model, marka veya özellik ara..."
+          aria-label="Ürün ara"
+        />
+      </div>
+
+      <div class="stats" id="vitrin-ozet">Yükleniyor...</div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">YENİ SEZON KOLEKSİYON</span>
+        <h2>Adımına en uygun modeli keşfet</h2>
+        <p>Kategorilere göz at, beğendiğin modelde <strong>İncele</strong> butonuna tıklayarak ürün galerisini ve teknik detaylarını gör.</p>
+      </div>
+      <div class="kategori-listesi" id="kategori-listesi"></div>
+    </div>
+  </section>
+
+  <main class="container vitrin-alani">
+    <div class="section-head">
+      <h3 id="liste-basligi">Tüm Modeller</h3>
+      <span id="sonuc-sayisi"></span>
+    </div>
+
+    <div class="urun-grid" id="urun-grid"></div>
+    <div class="durum-mesaji gizli" id="durum-mesaji"></div>
+  </main>
+
+  <!-- Ürün İnceleme Modal Penceresi -->
+  <div class="modal-arka gizli" id="incele-modal" role="dialog" aria-modal="true">
+    <div class="modal-kutu">
+      <button type="button" class="modal-kapat" id="modal-kapat" aria-label="Kapat">✕</button>
+      <div class="modal-icerik" id="modal-icerik"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
